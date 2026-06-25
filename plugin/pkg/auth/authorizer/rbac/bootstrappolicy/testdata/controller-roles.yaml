@@ -1297,7 +1297,6 @@ items:
     - resource.k8s.io
     resources:
     - resourceclaims
-    - resourceclaims/status
     verbs:
     - patch
     - update
